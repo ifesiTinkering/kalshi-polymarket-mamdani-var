@@ -1,0 +1,190 @@
+======================================================================
+VAR(1) Price Discovery Analysis: Polymarket vs Kalshi
+NYC Mayoral Election - Mamdani Market
+Following: Ng, Peng, Tao, Zhou (2025)
+
+*** CORRECTED: Only using consecutive 30-min intervals ***
+======================================================================
+
+Processing: Primary Convergence (Jun 23-27)...
+
+======================================================================
+VAR(1) Results: Primary Convergence (Jun 23-27)
+======================================================================
+Consecutive 30-min observations: 115
+
+Kalshi Return Equation: R^K_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Poly (Poly→Kalshi):  -0.0184  (t= -1.05, p=0.2959)
+  L1.R_Kalshi (own-lag):    -0.1648
+  R²: 0.0382    DW: 2.0455
+
+Polymarket Return Equation: R^P_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Kalshi (Kalshi→Poly):  -0.3838  (t= -0.81, p=0.4168)
+  L1.R_Poly (own-lag):        -0.0334
+  R²: 0.0068    DW: 1.9986
+
+Price Discovery Interpretation:
+------------------------------------------------------------
+  ○ No significant lead-lag relationship
+
+Granger Causality Tests:
+------------------------------------------------------------
+H0: Polymarket does NOT Granger-cause Kalshi
+  F = 1.0925, p = 0.2982 
+  => Fail to reject H0
+
+H0: Kalshi does NOT Granger-cause Polymarket
+  F = 0.6592, p = 0.4186 
+  => Fail to reject H0
+
+Processing: Quiet Period (Jun 28 - Sep 1)...
+
+======================================================================
+VAR(1) Results: Quiet Period (Jun 28 - Sep 1)
+======================================================================
+Consecutive 30-min observations: 1455
+
+Kalshi Return Equation: R^K_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Poly (Poly→Kalshi):  -0.0111  (t= -0.16, p=0.8764)
+  L1.R_Kalshi (own-lag):    -0.3965
+  R²: 0.1569    DW: 2.1707
+
+Polymarket Return Equation: R^P_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Kalshi (Kalshi→Poly):   0.0048  (t=  0.55, p=0.5815)
+  L1.R_Poly (own-lag):        -0.2074
+  R²: 0.0436    DW: 2.0243
+
+Price Discovery Interpretation:
+------------------------------------------------------------
+  ○ No significant lead-lag relationship
+
+Granger Causality Tests:
+------------------------------------------------------------
+H0: Polymarket does NOT Granger-cause Kalshi
+  F = 0.0242, p = 0.8764 
+  => Fail to reject H0
+
+H0: Kalshi does NOT Granger-cause Polymarket
+  F = 0.3039, p = 0.5815 
+  => Fail to reject H0
+
+Processing: Walden/Hochul (Sep 2-27)...
+
+======================================================================
+VAR(1) Results: Walden/Hochul (Sep 2-27)
+======================================================================
+Consecutive 30-min observations: 737
+
+Kalshi Return Equation: R^K_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Poly (Poly→Kalshi):  -0.0179  (t= -0.25, p=0.8046)
+  L1.R_Kalshi (own-lag):    -0.2918
+  R²: 0.0852    DW: 2.0681
+
+Polymarket Return Equation: R^P_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Kalshi (Kalshi→Poly):  -0.0041  (t= -0.23, p=0.8205)
+  L1.R_Poly (own-lag):         0.0195
+  R²: 0.0005    DW: 1.9942
+
+Price Discovery Interpretation:
+------------------------------------------------------------
+  ○ No significant lead-lag relationship
+
+Granger Causality Tests:
+------------------------------------------------------------
+H0: Polymarket does NOT Granger-cause Kalshi
+  F = 0.0612, p = 0.8047 
+  => Fail to reject H0
+
+H0: Kalshi does NOT Granger-cause Polymarket
+  F = 0.0515, p = 0.8206 
+  => Fail to reject H0
+
+Processing: Adams/Debates (Sep 28 - Oct 23)...
+
+======================================================================
+VAR(1) Results: Adams/Debates (Sep 28 - Oct 23)
+======================================================================
+Consecutive 30-min observations: 1065
+
+Kalshi Return Equation: R^K_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Poly (Poly→Kalshi):   0.1231  (t=  1.53, p=0.1265)
+  L1.R_Kalshi (own-lag):    -0.4363
+  R²: 0.1941    DW: 2.1892
+
+Polymarket Return Equation: R^P_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Kalshi (Kalshi→Poly):   0.0009  (t=  0.09, p=0.9289)
+  L1.R_Poly (own-lag):        -0.1325
+  R²: 0.0175    DW: 2.0116
+
+Price Discovery Interpretation:
+------------------------------------------------------------
+  ○ No significant lead-lag relationship
+
+Granger Causality Tests:
+------------------------------------------------------------
+H0: Polymarket does NOT Granger-cause Kalshi
+  F = 2.3346, p = 0.1268 
+  => Fail to reject H0
+
+H0: Kalshi does NOT Granger-cause Polymarket
+  F = 0.0080, p = 0.9289 
+  => Fail to reject H0
+
+Processing: Final Stretch (Oct 24 - Nov 4)...
+
+======================================================================
+VAR(1) Results: Final Stretch (Oct 24 - Nov 4)
+======================================================================
+Consecutive 30-min observations: 564
+
+Kalshi Return Equation: R^K_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Poly (Poly→Kalshi):   0.1525**  (t=  2.05, p=0.0401)
+  L1.R_Kalshi (own-lag):    -0.4304
+  R²: 0.1947    DW: 2.1413
+
+Polymarket Return Equation: R^P_t = c + φ₁*R^K_{t-1} + φ₂*R^P_{t-1} + u_t
+------------------------------------------------------------
+  L1.R_Kalshi (Kalshi→Poly):   0.0197  (t=  0.91, p=0.3607)
+  L1.R_Poly (own-lag):         0.0334
+  R²: 0.0025    DW: 2.0008
+
+Price Discovery Interpretation:
+------------------------------------------------------------
+  ✓ POLYMARKET LEADS KALSHI
+    A 1% Polymarket return predicts 0.15% Kalshi return next period
+
+Granger Causality Tests:
+------------------------------------------------------------
+H0: Polymarket does NOT Granger-cause Kalshi
+  F = 4.2127, p = 0.0406 **
+  => REJECT H0: Polymarket Granger-causes Kalshi
+
+H0: Kalshi does NOT Granger-cause Polymarket
+  F = 0.8355, p = 0.3611 
+  => Fail to reject H0
+
+======================================================================
+SUMMARY TABLE: Cross-Market Lead-Lag Coefficients
+======================================================================
+Chunk                                    N  Poly→Kalshi   t-stat  Kalshi→Poly   t-stat
+-------------------------------------------------------------------------------------
+Primary Convergence (Jun 23-27)        115   -0.0184       -1.05   -0.3838       -0.81
+Quiet Period (Jun 28 - Sep 1)         1455   -0.0111       -0.16    0.0048        0.55
+Walden/Hochul (Sep 2-27)               737   -0.0179       -0.25   -0.0041       -0.23
+Adams/Debates (Sep 28 - Oct 23)       1065    0.1231        1.53    0.0009        0.09
+Final Stretch (Oct 24 - Nov 4)         564    0.1525**      2.05    0.0197        0.91
+-------------------------------------------------------------------------------------
+Significance: *** p<0.01, ** p<0.05, * p<0.10
+
+Paper benchmark (2024 Election, Table 5):
+  Poly→Kalshi: 0.2642*** (t=5.60)
+  Kalshi→Poly: 0.0055    (t=0.11)
